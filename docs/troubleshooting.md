@@ -26,6 +26,12 @@ For a flavor without an explicit `image` property, the expected file is:
 
 Check letter case, file extension, category ID and the resulting URL in browser developer tools. The fallback UI is not proof that the original image exists.
 
+## Featured flavor artwork is broken but the catalog preview works
+
+`Featured.tsx` renders an ordinary `<img>` for every featured flavor with a nonempty resolved image path. Unlike the explorer preview, it **does not register an `onError` fallback**, so a featured card can display a broken image while the interactive catalog shows its intentional fallback. First verify that the **same flavor ID and `categoryId`** resolve to the intended `/images/flavors/<categoryId>/<id>.jpg` in `src/data/flavors.ts`; then inspect the actual published request URL, status **and content type** (a `200` returning `index.html` is not an image). Check filename case, extension and cache headers in the built `dist/` output. Do not replace the photo with invented artwork or mark the flavor unavailable as a workaround; fix the approved asset and retest **both** the featured card and preview.
+
+This is a source-backed diagnostic, not evidence of a production failure or browser test already completed.
+
 ## Corrected flavor image still shows the fallback
 
 `FlavorExplorer.tsx` records preview image failures in the **component-local `imgError` map keyed by flavor ID**. Once a particular image emits `onError`, switching categories or reselecting the same flavor does not clear its error flag. That fallback is not proof that the server is still serving the missing file: after fixing an asset URL or deployment, **reload the page**, then inspect the resolved image response in developer tools. Verify the exact catalog image path, response status and any caching headers before changing flavor data.
