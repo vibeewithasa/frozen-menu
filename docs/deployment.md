@@ -61,4 +61,6 @@ Then review the build with `npm run preview`. A successful build does not replac
 
 ## Rollback
 
-Keep the previous known-good Git commit available. If a release is broken, use the hosting platform's deployment rollback mechanism when supported, or redeploy a known-good revision. Avoid making speculative live changes without reproducing the issue.
+Keep the previous known-good Git commit available. If a release is broken, use the hosting platform's deployment rollback mechanism when supported, or redeploy a known-good revision. **Verify the restoration in two conditions:** a browser with a warm asset cache and a clean private session. Rolling back `index.html` may not restore the previous **visible imagery** to returning visitors: `netlify.toml` can cache stable paths under `/images/` for up to one year as `immutable`, so the browser might retain an image from the failed release even when an older HTML deployment is active.
+
+Inspect the deployed build identifier, response headers, target image URLs, favicon and navigation after rollback. If different image bytes were published under the **same URL**, agree on versioned paths or a reviewed cache adjustment in the next release; repeated blind redeploys or force-refreshing only the operator's browser is not a reliable recovery procedure. Preserve the known-good revision and do not make speculative live changes without reproducing the issue.
