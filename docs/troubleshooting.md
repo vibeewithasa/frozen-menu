@@ -72,3 +72,7 @@ Run `npm run build` and `npm run preview`. Compare the deployed commit, hosting 
 ## Development server reachable from another device
 
 The `dev` script includes `vite --host`, which can expose the development server to other devices on the local network depending on firewall settings. For a strictly local session, invoke `npm exec vite -- --host 127.0.0.1` instead. Use a trusted network for phone testing; do not forward the development-server port to the internet. Confirm the actual listening address in the terminal.
+
+## Preview selection clears but the catalog stays filtered
+
+The close control in `FlavorExplorer.tsx` clears only `activeFlavor`. Category and search text remain in the Zustand store. If the preview returns to “Elige un sabor para verlo aquí”, select another visible result or clear filters independently. This empty selection differs from an image fallback inside an active preview, where the flavor name and details are still shown.
