@@ -81,3 +81,7 @@ After changing these fields, click the actual links on desktop and mobile, verif
 ## Gallery image descriptions
 
 `GalleryImage` requires `src` and `alt` in `src/config/site.ts`. For new approved photos, use a brief description of what is visible and relevant to the business rather than a filename, repeated brand name or marketing claim. Review the actual image and its description together. If a photo is intended to be decorative, explicitly review the rendering component before deciding whether empty alternative text is suitable.
+
+## Business-hours entry labels
+
+`Footer.tsx` maps `site.hours` using the `days` field as the React list key. When adding approved business hours, use distinct day or range labels and avoid conflicting overlapping schedules. Verify the footer and visit section show the same intended schedule; this is a static display, not a calculation of whether the shop is open right now.
