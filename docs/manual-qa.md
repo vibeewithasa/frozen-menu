@@ -116,3 +116,9 @@ When changing availability or featured flags in `src/data/flavors.ts`, test each
 - [ ] Change `season` on a test flavor: confirm this metadata alone does not schedule automatic visibility changes.
 
 Restore all temporary catalog edits before committing or publishing. These are manual scenarios, not assertions that a browser test has already passed.
+
+## Search normalization edge cases
+
+- [ ] Search for an existing display name with leading/trailing spaces, mixed case and its accented/unaccented spelling; compare the settled result set.
+- [ ] Search using only spaces and verify that the category filter still applies and the text filter does not exclude results.
+- [ ] Use an internal extra space and record whether the name matches; trimming does not normalize internal whitespace. Treat these as source-derived test cases, not a test report.
