@@ -35,3 +35,7 @@ npm run preview
 4. Check desktop and mobile widths before committing.
 
 The repository does not currently declare a `test` npm script. Use the manual testing checklist until automated coverage is added.
+
+## Build and type-check separation
+
+The current `build` script is `vite build`, while `typecheck` runs `tsc --noEmit`. Run both independently: a successful bundle is not evidence that the TypeScript check passed. The `lint` script treats warnings as errors. Record each exit status separately when handing off a change.
