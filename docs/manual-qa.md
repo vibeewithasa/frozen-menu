@@ -122,3 +122,7 @@ Restore all temporary catalog edits before committing or publishing. These are m
 - [ ] Search for an existing display name with leading/trailing spaces, mixed case and its accented/unaccented spelling; compare the settled result set.
 - [ ] Search using only spaces and verify that the category filter still applies and the text filter does not exclude results.
 - [ ] Use an internal extra space and record whether the name matches; trimming does not normalize internal whitespace. Treat these as source-derived test cases, not a test report.
+
+## Truncated names and badge competition
+
+Explorer result names use `truncate`, while newly marked flavors add a `Nuevo` badge and every result includes a color swatch. Check a long real flavor name at phone widths and enlarged text settings, including entries marked new. Confirm the full name is available in the preview and the result remains distinguishable from similarly named flavors. Record screenshots if the name becomes ambiguous.
