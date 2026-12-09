@@ -126,3 +126,7 @@ Restore all temporary catalog edits before committing or publishing. These are m
 ## Truncated names and badge competition
 
 Explorer result names use `truncate`, while newly marked flavors add a `Nuevo` badge and every result includes a color swatch. Check a long real flavor name at phone widths and enlarged text settings, including entries marked new. Confirm the full name is available in the preview and the result remains distinguishable from similarly named flavors. Record screenshots if the name becomes ambiguous.
+
+## Final page of flavor results
+
+The explorer starts with 24 results and adds 24 per `Cargar más` activation. Test a filtered result set with exactly 24 entries and, where catalog data allows, sets just above and below that boundary. For a partial final page, confirm the remaining count is accurate, no duplicate flavor appears, and the load-more button disappears once all matches are displayed. Record the actual catalog revision and query used.
