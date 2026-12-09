@@ -77,3 +77,7 @@ After changing these fields, click the actual links on desktop and mobile, verif
 - Image paths exist, and descriptions/alt text are appropriate.
 - Unavailable products are clearly represented.
 - No invented addresses, opening hours or customer reviews were added.
+
+## Gallery image descriptions
+
+`GalleryImage` requires `src` and `alt` in `src/config/site.ts`. For new approved photos, use a brief description of what is visible and relevant to the business rather than a filename, repeated brand name or marketing claim. Review the actual image and its description together. If a photo is intended to be decorative, explicitly review the rendering component before deciding whether empty alternative text is suitable.
