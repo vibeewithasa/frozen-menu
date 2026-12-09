@@ -34,3 +34,7 @@ For any future deep-link, bookmarking or persisted-filter feature, decide the UR
 ## Content-dependent sections
 
 Business sections such as gallery, reviews and visit details are optional. Keep them conditional rather than publishing invented placeholder information.
+
+## Explorer-local display state
+
+`useFlavorStore` owns the selected ID, category and query. `FlavorExplorer` separately owns the visible-result limit and image-error map in component state. Changes to the category or deferred query reset the visible limit to 24, but do not clear the image-error map. When refactoring, preserve this distinction deliberately and decide which state should survive a component remount.
