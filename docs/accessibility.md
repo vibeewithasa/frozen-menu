@@ -101,3 +101,7 @@ On a physical touch device, drag through the grid with slow and quick gestures, 
 Review text/background contrast, zoom to 200%, narrow viewport reflow and focus visibility in the current **light, cream-colored appearance**. The application does not presently implement a separate dark theme; do not report dark-mode accessibility tests as passing unless such a theme is added and actually exercised.
 
 When fixing an issue, record the browser, assistive technology (if used), reproduction steps and expected behavior.
+
+## Focus after closing a flavor preview
+
+The preview's close button calls `setActive(null)` and is removed when no flavor is selected; it does not explicitly restore focus to the selected result. Test keyboard activation of a flavor followed by keyboard dismissal, then press Tab and Shift+Tab and record the new focus location. Repeat after filtering the selected flavor out of the list. Any focus-restoration change should handle a missing original control. This is a source-derived scenario, not a confirmed browser failure.
