@@ -68,3 +68,7 @@ When a deployed image breaks, inspect its exact request URL, `Content-Type`, res
 ## The deployed page differs from local
 
 Run `npm run build` and `npm run preview`. Compare the deployed commit, hosting build logs, network requests and caching behavior. The Netlify configuration lives in `netlify.toml`.
+
+## Development server reachable from another device
+
+The `dev` script includes `vite --host`, which can expose the development server to other devices on the local network depending on firewall settings. For a strictly local session, invoke `npm exec vite -- --host 127.0.0.1` instead. Use a trusted network for phone testing; do not forward the development-server port to the internet. Confirm the actual listening address in the terminal.
