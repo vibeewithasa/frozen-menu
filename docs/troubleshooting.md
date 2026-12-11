@@ -80,3 +80,7 @@ The close control in `FlavorExplorer.tsx` clears only `activeFlavor`. Category a
 ## Missing social contact icon in the footer
 
 The footer derives social links through `instagramUrl()`, `facebookUrl()` and `whatsappUrl()`, then conditionally renders each link. Check the corresponding approved setting in `src/config/site.ts` before editing the component. An intentionally empty setting suppresses that icon; do not invent an account or phone number to make it appear.
+
+## Image works locally but fails on the hosted menu
+
+Compare the exact request path in the browser Network panel with the file path tracked in Git. Check the capitalization of the category folder, filename and extension, especially when the edit originated on Windows. For an automatically derived image URL, compare the expected `/images/flavors/<categoryId>/<id>.jpg` path with the catalog IDs. For an explicit `image`, inspect that exact URL. Rebuild and check the published image response after fixing the mismatch.
