@@ -51,6 +51,10 @@ npm run build
 
 Then review the build with `npm run preview`. A successful build does not replace browser checks.
 
+## Indexing settings for preview builds
+
+`public/robots.txt` allows crawling. Check the deployed response for `/robots.txt` when reviewing a public production URL. If a preview needs to stay private, confirm access restrictions on the preview host before sharing it and test its URL from a signed-out session.
+
 ## After publishing
 
 1. Open the site in a normal browser and a private window.
