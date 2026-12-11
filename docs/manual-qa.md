@@ -138,3 +138,7 @@ The header and footer brand links both use `#top`, which belongs to the Hero sec
 ## Desktop preview at constrained heights
 
 The explorer preview becomes sticky at the large breakpoint (`lg:sticky lg:top-24`). At a wide but short viewport, select a flavor with a description and scroll through the results. Verify that all preview details and the close control can be reached without being covered by the fixed navigation. Repeat with enlarged browser text and record any clipping.
+
+## Recovering from an empty filtered menu
+
+Pick a category and search for a known flavor from a different category. Verify that the search field keeps its text and the grid shows the empty state with no `Cargar más` button. Switch to `Todos` while keeping the same query, then confirm the flavor appears. Clear the search and confirm that the unfiltered grid returns.
