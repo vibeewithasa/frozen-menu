@@ -71,6 +71,10 @@ An address without a map link still displays the address section, and a map link
 
 After changing these fields, click the actual links on desktop and mobile, verify the destination profile/number with the business owner, and check that `Pedir por WhatsApp` contains the intended prefilled message. A working social domain is not proof that it is the correct account.
 
+## Changing a flavor's palette
+
+A flavor's `theme` selects colors from `src/lib/flavorTheme.ts`. Inspect the small swatch, the selected button's text and background, and the large preview after changing a theme. Include an unavailable flavor if it uses the palette, because the grid dims that button. The flavor name and availability label should remain readable without relying on the swatch.
+
 ## Review checklist
 
 - Names, spelling and category assignments are correct.
