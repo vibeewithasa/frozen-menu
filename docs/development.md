@@ -39,3 +39,7 @@ The repository does not currently declare a `test` npm script. Use the manual te
 ## Build and type-check separation
 
 The current `build` script is `vite build`, while `typecheck` runs `tsc --noEmit`. Run both independently: a successful bundle is not evidence that the TypeScript check passed. The `lint` script treats warnings as errors. Record each exit status separately when handing off a change.
+
+## When preview shows an older menu
+
+`npm run dev` serves the source with live updates. `npm run preview` serves the existing `dist/` output, so edits to the catalog or public images need a fresh `npm run build` first. Check the URL printed by the command and reopen the preview after rebuilding. If an image still looks old, use the [cache verification steps](deployment.md#cache-verification-for-updated-images).
