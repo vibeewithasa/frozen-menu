@@ -38,3 +38,7 @@ Business sections such as gallery, reviews and visit details are optional. Keep 
 ## Explorer-local display state
 
 `useFlavorStore` owns the selected ID, category and query. `FlavorExplorer` separately owns the visible-result limit and image-error map in component state. Changes to the category or deferred query reset the visible limit to 24, but do not clear the image-error map. When refactoring, preserve this distinction deliberately and decide which state should survive a component remount.
+
+## Contact URL helpers and callers
+
+`site.ts` owns the configured social identifiers and provides URL helpers that return null for missing values. `Nav.tsx` passes an order-message string to `whatsappUrl`, whereas Footer uses it without a prefilled message. Preserve this distinction when changing contact copy, and verify the destination and encoded text independently. No helper sends an order or confirms payment.
