@@ -105,3 +105,7 @@ When fixing an issue, record the browser, assistive technology (if used), reprod
 ## Focus after closing a flavor preview
 
 The preview's close button calls `setActive(null)` and is removed when no flavor is selected; it does not explicitly restore focus to the selected result. Test keyboard activation of a flavor followed by keyboard dismissal, then press Tab and Shift+Tab and record the new focus location. Repeat after filtering the selected flavor out of the list. Any focus-restoration change should handle a missing original control. This is a source-derived scenario, not a confirmed browser failure.
+
+## Combined selected and unavailable states
+
+The explorer uses `aria-pressed` for the active flavor button, and unavailable flavors remain selectable with reduced opacity. Verify that a selected unavailable flavor is distinguishable without relying only on color and that the preview's `Agotado` badge communicates availability. Test with enlarged text and a screen reader; do not infer that dimming announces stock status.
