@@ -85,3 +85,7 @@ After changing these fields, click the actual links on desktop and mobile, verif
 ## Business-hours entry labels
 
 `Footer.tsx` maps `site.hours` using the `days` field as the React list key. When adding approved business hours, use distinct day or range labels and avoid conflicting overlapping schedules. Verify the footer and visit section show the same intended schedule; this is a static display, not a calculation of whether the shop is open right now.
+
+## Featured-card stock messaging
+
+A featured flavor may be unavailable. The Featured card displays the category and optional `Nuevo` badge, but does not display the explorer preview's `Agotado` badge. When editing featured and availability flags, compare both surfaces with approved business expectations. A consistent stock badge would require a reviewed implementation change.
