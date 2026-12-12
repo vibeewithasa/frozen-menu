@@ -130,3 +130,7 @@ Explorer result names use `truncate`, while newly marked flavors add a `Nuevo` b
 ## Final page of flavor results
 
 The explorer starts with 24 results and adds 24 per `Cargar más` activation. Test a filtered result set with exactly 24 entries and, where catalog data allows, sets just above and below that boundary. For a partial final page, confirm the remaining count is accurate, no duplicate flavor appears, and the load-more button disappears once all matches are displayed. Record the actual catalog revision and query used.
+
+## Return-to-top navigation
+
+The header and footer brand links both use `#top`, which belongs to the Hero section. Starting at the end of the catalog, activate the footer brand link and confirm the intended top content becomes visible. Repeat via keyboard, with reduced motion and with the mobile menu previously opened. Record focus and the resulting fragment separately.
