@@ -76,3 +76,7 @@ The `dev` script includes `vite --host`, which can expose the development server
 ## Preview selection clears but the catalog stays filtered
 
 The close control in `FlavorExplorer.tsx` clears only `activeFlavor`. Category and search text remain in the Zustand store. If the preview returns to “Elige un sabor para verlo aquí”, select another visible result or clear filters independently. This empty selection differs from an image fallback inside an active preview, where the flavor name and details are still shown.
+
+## Missing social contact icon in the footer
+
+The footer derives social links through `instagramUrl()`, `facebookUrl()` and `whatsappUrl()`, then conditionally renders each link. Check the corresponding approved setting in `src/config/site.ts` before editing the component. An intentionally empty setting suppresses that icon; do not invent an account or phone number to make it appear.
