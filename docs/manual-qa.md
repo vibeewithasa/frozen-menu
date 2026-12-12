@@ -134,3 +134,7 @@ The explorer starts with 24 results and adds 24 per `Cargar más` activation. Te
 ## Return-to-top navigation
 
 The header and footer brand links both use `#top`, which belongs to the Hero section. Starting at the end of the catalog, activate the footer brand link and confirm the intended top content becomes visible. Repeat via keyboard, with reduced motion and with the mobile menu previously opened. Record focus and the resulting fragment separately.
+
+## Desktop preview at constrained heights
+
+The explorer preview becomes sticky at the large breakpoint (`lg:sticky lg:top-24`). At a wide but short viewport, select a flavor with a description and scroll through the results. Verify that all preview details and the close control can be reached without being covered by the fixed navigation. Repeat with enlarged browser text and record any clipping.
